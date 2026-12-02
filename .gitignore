@@ -1,0 +1,11 @@
+*.bs
+*.c
+*.o
+Makefile
+Makefile.old
+MYMETA.*
+blib/
+pm_to_blib
+Vips-*/
+Vips-*.tar.gz
+operations_pod_to_blib
